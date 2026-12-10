@@ -1,0 +1,3 @@
+submission: 01a25d62-9bf3-778c-b14c-dbb73f9cde65
+competition: u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa
+commit: 24ba48e663c0772b3a7dfdba7207f3ac5d61e603
